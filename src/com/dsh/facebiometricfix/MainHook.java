@@ -1,3 +1,30 @@
+/*
+ * FaceBiometricFix — PGIM10 / ColorOS 14 adaptation
+ * Copyright (C) 2026 PensiveCar5231
+ *
+ * Based on FaceBiometricFix by WAYYYAW:
+ * https://github.com/WAYYYAW/FaceBiometricFix
+ * Upstream project licensed under GPL-3.0.
+ *
+ * Modified 2026-12-14: adapted the PreAuthInfo hook to the Android 14
+ * (ColorOS 14) signature whose final parameter is Context, ported the hook
+ * implementation to Java for libxposed API 102, and changed the package name.
+ *
+ * This program is free software: you can redistribute it and/or modify it
+ * under the terms of the GNU General Public License as published by the
+ * Free Software Foundation, version 3.
+ *
+ * This program is distributed in the hope that it will be useful, but
+ * WITHOUT ANY WARRANTY; without even the implied warranty of
+ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+ * GNU General Public License for more details.
+ *
+ * You should have received a copy of the GNU General Public License along
+ * with this program. If not, see <https://www.gnu.org/licenses/>.
+ *
+ * SPDX-License-Identifier: GPL-3.0-only
+ */
+
 package com.dsh.facebiometricfix;
 
 import android.content.Context;

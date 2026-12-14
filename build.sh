@@ -1,4 +1,11 @@
 #!/usr/bin/env bash
+# FaceBiometricFix — PGIM10 / ColorOS 14 adaptation
+# Copyright (C) 2026 PensiveCar5231
+#
+# This file is part of the GPL-3.0-only adaptation of FaceBiometricFix
+# (https://github.com/WAYYYAW/FaceBiometricFix).
+# SPDX-License-Identifier: GPL-3.0-only
+
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "$0")" && pwd)"

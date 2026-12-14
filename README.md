@@ -1,5 +1,7 @@
 # FaceBiometricFix (PGIM10 / ColorOS 14)
 
+**Languages:** English | [简体中文](README.zh-CN.md)
+
 Based on [WAYYYAW/FaceBiometricFix](https://github.com/WAYYYAW/FaceBiometricFix) (GPL-3.0), this is a device-adapted LSPosed module for the OPPO PGIM10 running ColorOS 14 / Android 14 (SDK 34). It uses the libxposed API 102.
 
 > **Project status:** the APK builds successfully, has been installed on the target PGIM10, and was enabled with the System Framework scope. After a reboot, the LSPosed log confirmed that both hooks loaded and that the bypass path triggered. Full end-to-end biometric authentication was not independently measured. Enable it at your own risk and verify the logs first.
@@ -101,6 +103,12 @@ You can also run `logcat -s FaceBiometricFix`. If you see lines starting with `F
 - It changes the biometric eligibility decision, not the security of face recognition itself.
 - To roll back: turn the module off in the LSPosed manager and reboot, or uninstall the module app. If the system fails to boot, use Magisk safe mode or LSPosed's module-disable prompt.
 
-## License
+## License and copyright
 
-GPL-3.0; see `LICENSE`. This is a derivative of `WAYYYAW/FaceBiometricFix`.
+- Copyright (C) 2026 PensiveCar5231 (GitHub account) for the PGIM10 adaptation.
+- Upstream FaceBiometricFix is Copyright (C) 2026 WAYYYAW and FaceBiometricFix contributors.
+- This repository is licensed under **GPL-3.0-only**; see [LICENSE](LICENSE) for the full license text. GPL-3.0-only is used because the upstream project declares GPL v3.0 without an "or any later version" clause.
+- `libs/libxposed-api-102.jar` is provided under Apache-2.0; see [libs/LICENSE.libxposed](libs/LICENSE.libxposed).
+- Detailed attribution, modification, third-party, and redistribution notices: [COPYRIGHT.md](COPYRIGHT.md) (English) / [COPYRIGHT.zh-CN.md](COPYRIGHT.zh-CN.md) (Chinese).
+- This is an unofficial derivative. It is not affiliated with or endorsed by the upstream author, OPPO, Google, LSPosed, or libxposed. Names and trademarks belong to their respective owners.
+- This summary does not replace the license texts; if it conflicts with a license text, the license text controls.
