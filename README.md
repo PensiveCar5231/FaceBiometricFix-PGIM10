@@ -4,6 +4,10 @@ Based on [WAYYYAW/FaceBiometricFix](https://github.com/WAYYYAW/FaceBiometricFix)
 
 > **Project status:** the APK builds successfully, has been installed on the target PGIM10, and was enabled with the System Framework scope. After a reboot, the LSPosed log confirmed that both hooks loaded and that the bypass path triggered. Full end-to-end biometric authentication was not independently measured. Enable it at your own risk and verify the logs first.
 
+## Download
+
+Prebuilt APK: [Releases](https://github.com/PensiveCar5231/FaceBiometricFix-PGIM10/releases)
+
 ## Why this adaptation is needed
 
 The upstream module targets a newer Android signature for
