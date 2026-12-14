@@ -9,7 +9,7 @@ This document records the copyright attribution, licensing terms, and third-part
 - Adaptation author: PensiveCar5231 (GitHub account)
 - Notice date: 2026-12-14
 - Primary language: Java (Android, libxposed API 102)
-- Release: v1.0 (APK)
+- Releases: v1.0 and v1.1 (APK)
 
 ## 2. Upstream work
 
@@ -27,8 +27,8 @@ Copyright (C) 2026 PensiveCar5231 (GitHub account). The modifications, Java adap
 Principal changes:
 
 1. Adapted the `com.android.server.biometrics.PreAuthInfo#getStatusForBiometricAuthenticator` hook to the Android 14 / ColorOS 14 signature (the final parameter is `Context`), while retaining the upstream `BiometricCameraManager` signature as a fallback.
-2. Reorganized the module's core hooks as Java source (`src/com/dsh/facebiometricfix/MainHook.java`) using libxposed API 102.
-3. Used package name `com.dsh.facebiometricfix` and configured versionCode 1 / versionName 1.0, Xposed metadata, and resources.
+2. Reorganized the module's core hooks as Java source (`src/com/dsh/facebiometricfix/MainHook.java` in v1.0; moved to `src/io/github/pensivecar5231/facebiometricfix/MainHook.java` in v1.1) using libxposed API 102.
+3. Used package name `com.dsh.facebiometricfix` for v1.0; for v1.1 (the LSPosed Modules Repository package) the application ID is `io.github.pensivecar5231.facebiometricfix`, with versionCode 2 / versionName 1.1, Xposed metadata, and resources.
 4. Added a standalone build script, `build.sh`. On arm64 hosts the Android SDK's `aapt2` binaries are not executable, so the build uses `aapt` (v1) and system `zipalign` instead.
 5. Added the README, Chinese documentation, LSPosed log verification record, and this copyright notice.
 
@@ -73,6 +73,9 @@ Date of modification: 2026-12-14. Modifications in this repository do not change
 - The release tag `v1.0` points to commit `25000ff7c6a6f6dda549c89438d7028036928c8d`. The v1.0 APK was built from the source at that commit.
 - Later documentation and copyright updates on `main` do not change the v1.0 APK binary. The corresponding source is available at the `v1.0` tag in this repository.
 - The v1.0 APK is signed with a locally generated debug key, not a production release key. Anyone redistributing the APK must still comply with GPL-3.0-only.
+- v1.1 APK: https://github.com/PensiveCar5231/FaceBiometricFix-PGIM10/releases/tag/v1.1
+- The release tag `v1.1` points to the commit from which the v1.1 APK was built. v1.1 uses the application ID `io.github.pensivecar5231.facebiometricfix` and is not an in-place upgrade of v1.0 (`com.dsh.facebiometricfix`). The corresponding source is available at the `v1.1` tag.
+- The v1.1 APK is also signed with the locally generated debug key, not a production release key.
 - The project provides no express or implied warranty. The disclaimer of warranty and limitation of liability in GPL-3.0 sections 15 and 16 apply.
 
 ## 7. Use, safety, and compliance

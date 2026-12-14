@@ -25,7 +25,7 @@
  * SPDX-License-Identifier: GPL-3.0-only
  */
 
-package com.dsh.facebiometricfix;
+package io.github.pensivecar5231.facebiometricfix;
 
 import android.content.Context;
 import android.util.Log;

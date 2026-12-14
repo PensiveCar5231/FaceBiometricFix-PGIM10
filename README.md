@@ -74,6 +74,8 @@ For an update, bump `android:versionCode` in `AndroidManifest.xml` first. `debug
 
 ## Install and enable
 
+Starting with v1.1, the application ID is `io.github.pensivecar5231.facebiometricfix` for the LSPosed Modules Repository. v1.1 is a separate app from v1.0 (`com.dsh.facebiometricfix`); if v1.0 is installed, disable or uninstall it before enabling v1.1 so that two copies of the module do not run at the same time.
+
 1. Install `dist/FaceBiometricFix-PGIM10.apk`.
 2. Open the LSPosed manager → Modules → enable **FaceBiometricFix (PGIM10)**.
 3. Make sure the scope includes **System Framework** (`system`).

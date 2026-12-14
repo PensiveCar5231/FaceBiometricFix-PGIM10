@@ -77,6 +77,8 @@ bash build.sh
 
 ## 安装与启用
 
+从 v1.1 起，应用包名为 `io.github.pensivecar5231.facebiometricfix`，以满足 LSPosed 模块仓库的包名要求。v1.1 与 v1.0（`com.dsh.facebiometricfix`）是两个不同的应用；如果已安装 v1.0，请先停用或卸载 v1.0，再启用 v1.1，避免同时运行两份模块。
+
 1. 安装 `dist/FaceBiometricFix-PGIM10.apk`。
 2. 打开 LSPosed 管理器 → 模块 → 启用 **FaceBiometricFix (PGIM10)**。
 3. 确认作用域包含 **系统框架**（`system`）。

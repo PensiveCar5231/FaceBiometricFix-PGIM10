@@ -9,7 +9,7 @@
 - 本适配版本作者：PensiveCar5231（GitHub 账号）
 - 声明日期：2026-12-14
 - 主要语言：Java（Android，libxposed API 102）
-- 发布版本：v1.0（APK）
+- 发布版本：v1.0、v1.1（APK）
 
 ## 2. 上游作品
 
@@ -27,8 +27,8 @@ Copyright (C) 2026 PensiveCar5231（GitHub 账号）。本仓库相对于上游�
 主要修改：
 
 1. 适配 Android 14 / ColorOS 14 的 `com.android.server.biometrics.PreAuthInfo#getStatusForBiometricAuthenticator` 方法签名（最后一个参数为 `Context`），并保留上游 `BiometricCameraManager` 签名作为回退。
-2. 将模块核心 Hook 实现整理为 Java 源码（`src/com/dsh/facebiometricfix/MainHook.java`），使用 libxposed API 102。
-3. 使用包名 `com.dsh.facebiometricfix`，配置 versionCode 1 / versionName 1.0、Xposed 元数据和资源。
+2. 将模块核心 Hook 实现整理为 Java 源码（v1.0 为 `src/com/dsh/facebiometricfix/MainHook.java`，v1.1 已移动至 `src/io/github/pensivecar5231/facebiometricfix/MainHook.java`），使用 libxposed API 102。
+3. v1.0 使用包名 `com.dsh.facebiometricfix`；v1.1（LSPosed 模块仓库包名）使用应用包名 `io.github.pensivecar5231.facebiometricfix`，配置 versionCode 2 / versionName 1.1、Xposed 元数据和资源。
 4. 新增独立构建脚本 `build.sh`。在 arm64 主机上因 Android SDK 自带 `aapt2` 等二进制不可执行，构建改用 `aapt`（v1）与系统 `zipalign`。
 5. 增加 README、中文说明、LSPosed 日志验证记录和本版权声明。
 
@@ -73,6 +73,9 @@ Copyright (C) 2026 PensiveCar5231（GitHub 账号）。本仓库相对于上游�
 - 发布标签 `v1.0` 指向提交 `25000ff7c6a6f6dda549c89438d7028036928c8d`。v1.0 APK 由该提交的源代码构建。
 - 该提交之后在 `main` 分支上的文档和版权声明更新不改变 v1.0 APK 的二进制内容。对应源代码可在本仓库的 `v1.0` 标签处获取。
 - v1.0 APK 使用本机生成的调试密钥签名，不是生产发布密钥。任何人再分发该 APK 时，仍须遵守 GPL-3.0-only。
+- v1.1 APK：https://github.com/PensiveCar5231/FaceBiometricFix-PGIM10/releases/tag/v1.1
+- 发布标签 `v1.1` 指向用于构建 v1.1 APK 的提交。v1.1 使用应用包名 `io.github.pensivecar5231.facebiometricfix`，不是 v1.0（`com.dsh.facebiometricfix`）的原地升级；对应源代码可在 `v1.1` 标签处获取。
+- v1.1 APK 同样使用本机生成的 debug 密钥签名，不是生产发布密钥。
 - 本项目不提供任何明示或默示担保。GPL-3.0 第 15、16 条的不担保与责任限制条款适用于本软件。
 
 ## 7. 使用、安全与合规
